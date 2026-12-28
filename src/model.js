@@ -1,4 +1,4 @@
-/* 健促動物圖鑑：共用題目、角色及判定規則（前端與後端共用） */
+/* 健促動物圖鑑：個人探索題目、角色及判定規則 */
 const DIMENSIONS = [
  {id:"A",name:"專業知識",long:"專業背景與知識門檻"},
  {id:"B",name:"校情洞察",long:"校情分析與需求辨識"},
@@ -58,13 +58,4 @@ function classify(answers){
  else if(ranked[0].rate-ranked[4].rate<=.2+1e-9||eq(ranked[1].rate,ranked[2].rate))key="MIX";
  else key=[ranked[0].id,ranked[1].id].sort().join("");
  return {key,scores};
-}
-function summarize(records){
- records=records.filter(validateAnswers);const n=records.length,yes=Array(20).fill(0),roles=Object.fromEntries(Object.keys(ROLES).map(k=>[k,0]));
- for(const a of records){if(!validateAnswers(a))continue; a.forEach((v,i)=>yes[i]+=v);roles[classify(a).key]++}
- const dimensions=DIMENSIONS.map(d=>{
-  const ids=QUESTIONS.map((q,i)=>q[0]===d.id?i:-1).filter(i=>i>=0);
-  return {id:d.id,rate:n?ids.reduce((s,i)=>s+yes[i],0)/(n*ids.length):0};
- });
- return {n,yes,roles,dimensions};
 }
