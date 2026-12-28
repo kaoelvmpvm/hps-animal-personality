@@ -3,6 +3,10 @@ const context=vm.createContext({});
 vm.runInContext(fs.readFileSync(__dirname+"/../src/model.js","utf8")+"\nthis.M={QUESTIONS,DIMENSIONS,ROLES,validateAnswers,classify}",context);
 const M=context.M;
 assert.equal(M.QUESTIONS.length,20);assert.equal(Object.keys(M.ROLES).length,13);
+for(const [key,role] of Object.entries(M.ROLES)){
+  for(const field of ["summary","challenge","support"]) assert.ok(typeof role[field]==="string"&&role[field].length>15,`${key}: ${field}`);
+  assert.ok(role.support.includes("健多多"),`${key}: support should name the tool`);
+}
 function mk(counts){return M.QUESTIONS.map(([id],i)=>M.QUESTIONS.slice(0,i+1).filter(q=>q[0]===id).length<=(counts[id]||0)?1:0)}
 assert.equal(M.classify(mk({})).key,"LOW");
 assert.equal(M.classify(Array(20).fill(1)).key,"HIGH");

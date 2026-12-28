@@ -1,42 +1,234 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>健促動物圖鑑 · 我的健促推動者角色</title>
-<base target="_top">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f3e8">
+<title>健促動物圖鑑｜我的健促推動者角色</title>
 <style>
-:root{--ink:#203c37;--muted:#59736b;--teal:#187e67;--deep:#163e34;--paper:#f7f8f0;--line:#dfe7d9;--gold:#f1c96f;--white:#fff;--shadow:0 12px 40px #1b433414}
-*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 85% -20%,#d5e9bf 0,transparent 55%),var(--paper);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6;min-height:100vh}button,input{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible{outline:3px solid #d39731;outline-offset:3px}button:disabled{opacity:.55;cursor:not-allowed}a{color:var(--teal)}.top{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1260px;margin:auto;padding:13px 22px}.brand{font-size:19px;font-weight:900;letter-spacing:.025em;display:flex;align-items:center;gap:9px}.logo{display:grid;place-items:center;width:36px;height:36px;border-radius:13px;background:var(--deep);color:#f6d574}.nav{display:flex;align-items:center;gap:7px}.subtle{border:0;background:none;padding:7px 8px;font-size:13px;color:var(--muted)}main{max-width:1180px;margin:auto;padding:22px 20px 48px}.view{display:none}.view.active{display:block}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:34px 0;align-items:center}.hero-copy{max-width:580px}.kicker{font-size:13px;color:var(--teal);letter-spacing:0.14em;font-weight:800;margin-bottom:15px}.hero h1{font-size:clamp(40px,6vw,76px);line-height:1.12;letter-spacing:-.065em;margin:0 0 20px}.hero h1 em{font-style:normal;color:var(--teal)}.lead{font-size:18px;color:var(--muted);max-width:490px;margin:0 0 26px}.hero-art{position:relative;min-height:380px;border-radius:36px;background:radial-gradient(circle at 38% 24%,#f3e5ab 0,#e3e8c5 30%,#cde1bc 65%,#c1dac3 100%);overflow:hidden;display:grid;place-items:center;box-shadow:var(--shadow)}.hero-art:before{content:"";width:310px;height:310px;border:2px dashed #6d96676b;border-radius:50%;position:absolute}.hero-grid{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;transform:rotate(-4deg);padding:18px;max-width:420px;width:95%}.hero-pet{background:#fff9;border:1px solid #fff9;box-shadow:0 12px 22px #203c3720;border-radius:22px;padding:8px;aspect-ratio:1.2;display:grid;place-items:center}.hero-pet:nth-child(2),.hero-pet:nth-child(3){transform:translateY(13px)}.pet-art{position:relative;aspect-ratio:1;max-width:100%;overflow:hidden;border-radius:20px;display:grid;place-items:center;isolation:isolate;background:var(--pet-bg,#f0f3e8)}.pet-art:before{content:"";position:absolute;inset:14%;border:1px solid #fff9;border-radius:50%;z-index:-1}.pet-art img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;display:none}.pet-art img.loaded{display:block}.pet-art:has(img.loaded) .placeholder{display:none}.placeholder{font-size:clamp(52px,10vw,96px);display:grid;place-items:center;text-align:center;line-height:1.1;filter:drop-shadow(0 5px 5px #173b3414)}.placeholder span{display:block;font-size:11px;color:#587166;margin-top:9px;font-weight:700;letter-spacing:.03em}.hero-pet .pet-art{width:100%;aspect-ratio:1.35}.hero-pet .placeholder{font-size:58px}.hero-pet .placeholder span{display:none}.btn{border:0;background:var(--teal);color:white;font-weight:800;padding:13px 22px;border-radius:15px;box-shadow:0 6px 16px #127b6330;min-height:48px}.btn:hover{background:#126b57}.btn.secondary{background:white;border:1px solid #c9d8c9;color:var(--deep);box-shadow:none}.btn.outline{background:transparent;border:1px solid #b8c9b5;color:var(--deep);box-shadow:none}.btn.small{font-size:13px;min-height:40px;padding:8px 14px}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.notice{border-left:3px solid var(--gold);padding:10px 14px;background:#fffaf0;border-radius:0 12px 12px 0;font-size:13px;color:#6c6045;margin-top:14px}.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow)}.center{max-width:660px;margin:20px auto}.smallprint{font-size:12px;color:var(--muted);margin:18px 0 0}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:800}.field input{border:1px solid #c6d8c7;background:#f8faf5;border-radius:12px;padding:11px 13px;width:100%;min-height:48px;color:var(--ink)}.error{color:#a3332d;font-size:14px;font-weight:650;min-height:24px}.quiz{max-width:760px;margin:8px auto}.progress-row{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:800;color:var(--muted)}.progress{height:8px;border-radius:100px;background:#dce6d7;overflow:hidden;margin:12px 0 24px}.progress i{display:block;background:var(--teal);height:100%;border-radius:100px;transition:width .2s}.question-card{min-height:365px;display:flex;flex-direction:column;justify-content:space-between;padding:30px}.question-card h2{font-size:clamp(24px,4.4vw,34px);line-height:1.55;margin:5px 0 28px;letter-spacing:-.025em}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{border:2px solid #d5e3d5;border-radius:19px;background:#f8fbf5;min-height:105px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:23px}.option small{font-size:13px;color:var(--muted);font-weight:500}.option.yes:hover,.option.chosen{background:#daf0d9;border-color:#479c6d}.option.no:hover{background:#eff0f1;border-color:#8b9a9c}.option.no.chosen{background:#ebeff0;border-color:#73928c}.quiz-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:18px}.quiz-bottom span{font-size:13px;color:var(--muted)}.result{max-width:850px;margin:auto}.result-head{text-align:center;margin:0 0 18px}.result-head h1{font-size:clamp(30px,5vw,42px);margin:6px 0 2px}.role-card{display:grid;grid-template-columns:1fr 1.15fr;gap:25px;align-items:center}.role-card .pet-art{border-radius:27px}.role-name{font-size:clamp(31px,5vw,48px);line-height:1.12;letter-spacing:-.04em;margin:0 0 7px}.tag{display:inline-block;background:#e5efe1;border:1px solid #c9dec4;font-size:13px;font-weight:800;border-radius:40px;padding:5px 12px;margin-bottom:13px}.role-desc{font-size:18px;line-height:1.7;margin:9px 0 19px}.support{padding:15px 16px;border-radius:15px;background:#f1f6e8;border:1px solid #dfe9d5;font-size:15px}.support strong{display:block;color:var(--teal);margin-bottom:5px}.result-actions{margin-top:18px;justify-content:center}.success{color:var(--teal);font-weight:750;font-size:13px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:8px 0 18px;gap:10px}.section-head h1,.section-head h2{margin:0;letter-spacing:-.03em;line-height:1.3}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}.mini-card{padding:13px}.mini-card h3{margin:11px 0 0;font-size:19px}.mini-card p{margin:5px 0 8px;font-size:14px;color:var(--muted)}.foot{max-width:1180px;margin:auto;padding:0 20px 20px;font-size:12px;color:var(--muted)}@media(max-width:700px){.top{padding:12px 14px}.brand{font-size:16px}.nav .subtle{font-size:12px}main{padding:10px 14px 34px}.hero{grid-template-columns:1fr;padding:12px 0;gap:20px}.hero-art{min-height:240px;border-radius:24px}.hero-grid{max-width:315px;gap:8px;padding:8px}.hero-pet .placeholder{font-size:44px}.hero-art:before{width:220px;height:220px}.hero-copy .btn{width:100%}.hero-copy .btn.secondary{width:auto;flex:1}.lead{font-size:16px;margin-bottom:18px}.card{padding:18px;border-radius:19px}.question-card{min-height:310px;padding:20px}.question-card h2{margin-top:0}.option{min-height:91px}.role-card{grid-template-columns:1fr;gap:15px}.role-card .pet-art{max-width:290px;margin:auto;width:100%}.result-head{margin-top:9px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mini-card{padding:9px}.mini-card h3{font-size:16px}.mini-card p{font-size:12px}.section-head h1{font-size:26px}.question-card .options{gap:8px}.quiz-bottom .btn{font-size:13px;padding:10px 14px}.result-actions .btn{flex:1}}
-.profile{margin:18px 0 0}.profile summary{cursor:pointer;font-weight:800;color:var(--deep);list-style-position:inside}.profile summary::marker{color:var(--teal)}.profile p{font-size:13px;color:var(--muted);margin:8px 0 14px}.profile-row{display:grid;grid-template-columns:105px 1fr 50px;gap:11px;align-items:center;font-size:14px;margin:12px 0}.profile-track{height:12px;background:#e9efe5;border-radius:8px;overflow:hidden}.profile-fill{height:100%;background:var(--teal);border-radius:8px}.profile-pct{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}.profile-label{font-weight:700}.profile-fill.high{background:#c38e3a}@media(max-width:700px){.profile-row{grid-template-columns:85px 1fr 43px;gap:7px;font-size:13px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root {
+  color-scheme:light;
+  --paper:#f6f3e8; --surface:#fffdf7; --ink:#173b32; --muted:#50635a;
+  --green:#185c48; --green-dark:#103f32; --accent:#b45228; --rule:#d3d9cc;
+  --soft:#e5ebdf; --focus:#9e431f;
+  --body:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --display:"Noto Serif TC","Noto Serif CJK TC","Songti TC","PMingLiU",serif;
+  --space:clamp(16px,4vw,40px);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.65;overflow-wrap:break-word;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-top:env(safe-area-inset-top)}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+button:disabled{cursor:not-allowed;opacity:.55}
+button:active:not(:disabled){transform:translateY(1px)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.35}
+img{display:block;max-width:100%}
+.top{width:min(100%,1200px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px var(--space);border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(16px,3vw,20px);letter-spacing:.04em;white-space:nowrap}
+.logo{display:grid;place-items:center;width:32px;height:32px;background:var(--green);color:#f6dfaa;flex:none;border-radius:50%;font-size:19px}
+.nav{display:flex;align-items:center}
+.subtle{background:none;border:0;padding:10px 4px 10px 8px;min-height:44px;white-space:nowrap;color:var(--green);font-weight:700;font-size:14px}
+main{width:min(100%,1200px);margin:0 auto;flex:1;padding:24px var(--space) 36px}
+.view{display:none}
+.view.active{display:block}
+.eyebrow{color:var(--accent);font-size:14px;font-weight:800;letter-spacing:.08em;margin-bottom:12px}
+.hero{display:grid;gap:28px;align-items:center}
+.hero-copy{min-width:0}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,9.6vw,72px);line-height:1.22;letter-spacing:-.045em;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--green)}
+.lead{font-size:clamp(16px,2.2vw,20px);max-width:34em;color:var(--muted);margin-bottom:22px;line-height:1.7}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);border:1px solid var(--green);color:#fff;font-weight:750;min-height:52px;padding:12px 22px;border-radius:9px;line-height:1.4;text-align:center}
+.btn.secondary{background:transparent;border:1px solid #91a697;color:var(--green)}
+.btn.small{min-height:44px;padding:9px 14px;font-size:15px}
+.btn.outline{background:transparent;color:var(--muted);border:1px solid transparent}
+.hero-copy .actions{align-items:stretch}
+.hero-copy .btn:first-child{flex:1 0 100%}
+.hero-copy .btn.secondary{flex:1 0 100%}
+.smallprint{font-size:13px;line-height:1.6;color:var(--muted);margin-top:18px}
+.hero-art{position:relative;border-radius:6px 6px 100px 6px;min-height:230px;aspect-ratio:1.5;isolation:isolate;overflow:hidden;background:#e2e9d7}
+.hero-art::before{content:"";position:absolute;inset:7% 13%;border:1px solid #99ad8d;border-radius:50%;z-index:-1}
+.hero-art::after{content:"";position:absolute;inset:16% 20%;border:1px solid #b1bda2;border-radius:50%;z-index:-1}
+.hero-grid{height:100%;width:100%;position:absolute;inset:0}
+.hero-pet{position:absolute;width:54%;height:78%;display:grid;place-items:center;filter:drop-shadow(0 5px 1px #425f3f13)}
+.hero-pet:nth-child(1){top:1%;left:1%;transform:rotate(-6deg)}
+.hero-pet:nth-child(2){top:2%;right:0;transform:rotate(5deg)}
+.hero-pet:nth-child(3){top:32%;left:26%;width:51%;height:68%;z-index:2}
+.pet-art{position:relative;aspect-ratio:1;display:grid;place-items:center;isolation:isolate;min-width:0;overflow:hidden;background:var(--pet-bg,#e5ebdf);border-radius:50%}
+.pet-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0}
+.pet-art img.loaded{opacity:1}
+.pet-art:has(img.loaded) .placeholder{visibility:hidden}
+.placeholder{font-size:clamp(48px,11vw,112px);line-height:1;text-align:center}
+.hero-pet .pet-art{width:100%;height:100%;background:none;border-radius:0;aspect-ratio:auto}
+.hero-pet .placeholder{font-size:clamp(44px,10vw,90px)}
+.hero-pet img{object-fit:contain}
+.quiz{max-width:760px;margin:0 auto}
+.progress-row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:700}
+#progressLabel{color:var(--green);font-variant-numeric:tabular-nums}
+#completionLabel{color:var(--muted);font-size:14px;font-weight:500}
+.progress{height:7px;background:#dce2d5;border-radius:7px;margin:10px 0 24px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--green);border-radius:7px;transition:width .2s ease}
+.question-card{background:var(--surface);border-top:3px solid var(--green);border-radius:0 0 12px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;padding:clamp(20px,5vw,36px)}
+.question-card h2{font-size:clamp(23px,4.5vw,34px);font-weight:750;letter-spacing:-.025em;line-height:1.6;min-width:0}
+.options{display:grid;gap:10px}
+.option{display:flex;align-items:center;gap:14px;width:100%;min-height:66px;padding:13px 16px;border:1.5px solid #a1b2a3;background:#fffdf7;border-radius:10px;text-align:left;color:var(--ink)}
+.option .choice-mark{width:24px;height:24px;border:1.5px solid #789182;border-radius:50%;flex:none;display:grid;place-items:center;font-size:13px}
+.option .choice-mark::after{content:"";width:10px;height:10px;border-radius:50%;background:transparent}
+.option .choice-text{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.option strong{font-size:23px;line-height:1.25}
+.option small{color:var(--muted);font-size:14px;line-height:1.45}
+.option.chosen{background:#e6efe3;border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+.option.chosen .choice-mark::after{background:var(--green)}
+.option.chosen .choice-mark{border-color:var(--green)}
+.quiz-hint{color:var(--muted);font-size:14px;line-height:1.5;margin-top:14px}
+.quiz-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.review-actions p{color:var(--muted);margin-bottom:16px}
+.review-actions .btn{width:100%}
+.result{max-width:960px;margin:0 auto}
+.result-layout{display:grid;grid-template-areas:"title" "art" "feedback";gap:18px;align-items:start}
+.result-heading{grid-area:title}
+.result-name{font-family:var(--display);font-size:clamp(35px,8.6vw,59px);letter-spacing:-.04em;line-height:1.25}
+.role-tag{display:inline-block;font-weight:700;font-size:15px;color:var(--green);margin-top:6px}
+.result-art{grid-area:art;background:var(--pet-bg,#dce9de);border-radius:6px 6px 64px 6px;isolation:isolate;overflow:hidden}
+.result-art .pet-art{max-width:260px;margin:auto;width:100%;border-radius:0;background:transparent}
+.result-art .pet-art::before{content:"";position:absolute;inset:13%;border:1px solid #456b4d35;border-radius:50%;z-index:-1}
+.result-content{grid-area:feedback;min-width:0;display:grid;gap:20px}
+.encouragement{font-weight:750;font-size:clamp(19px,4.2vw,24px);line-height:1.55}
+.feedback-block h2{font-size:15px;font-weight:800;color:var(--muted);margin:0 0 8px}
+.feedback-block p{font-size:16px;line-height:1.75}
+.support{padding:18px 18px 18px 20px;border-left:4px solid var(--green);background:#e5ebdf;border-radius:0 8px 8px 0}
+.support h2{font-size:17px;color:var(--green-dark)}
+.profile{margin-top:28px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:0}
+.profile summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;font-weight:750;list-style:none}
+.profile summary::-webkit-details-marker{display:none}
+.profile summary::after{content:"+";font-weight:500;font-size:25px;color:var(--green)}
+.profile[open] summary::after{content:"−"}
+.profile-inner{padding:0 0 18px}
+.profile-inner>p{font-size:14px;color:var(--muted);margin-bottom:16px}
+.profile-row{display:grid;grid-template-columns:84px minmax(0,1fr) 43px;align-items:center;gap:8px;margin:13px 0;font-size:14px}
+.profile-label{font-weight:650}
+.profile-track{height:9px;background:#dce3d7;border-radius:8px;overflow:hidden}
+.profile-fill{height:100%;background:var(--green);border-radius:8px}
+.profile-pct{font-weight:750;text-align:right;font-variant-numeric:tabular-nums}
+.result-actions{margin-top:24px}
+.result-actions .btn{flex:1 1 135px}
+.section-head{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:24px}
+.section-head h1{font-family:var(--display);font-size:clamp(29px,5vw,44px);letter-spacing:-.03em}
+.section-head p{font-size:15px;color:var(--muted);margin-top:6px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:26px}
+.mini-card{min-width:0;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.mini-card .pet-art{border-radius:7px 7px 36px 7px}
+.mini-card h2{font-size:clamp(17px,3.8vw,21px);font-weight:800;letter-spacing:-.02em;margin:11px 0 4px}
+.mini-card .mini-tag{font-size:13px;font-weight:750;color:var(--green)}
+.mini-card .mini-summary{color:var(--muted);font-size:14px;line-height:1.6;margin-top:6px}
+.foot{width:min(100%,1200px);margin:0 auto;padding:16px var(--space) max(22px,env(safe-area-inset-bottom));border-top:1px solid var(--rule);font-size:12px;color:var(--muted)}
+@media(min-width:440px){
+ .hero-copy .btn:first-child,.hero-copy .btn.secondary{flex:0 1 auto}
+ .options{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .option{min-height:92px;justify-content:center;gap:12px}
+ .option .choice-text{flex-direction:column;gap:5px;align-items:start}
+}
+@media(min-width:700px){
+ main{padding-top:40px;padding-bottom:48px}
+ .hero{grid-template-columns:1fr 1fr;gap:32px;min-height:470px}
+ .hero-art{aspect-ratio:1.03;min-height:0}
+ .hero-pet{height:75%}
+ .hero-pet:nth-child(3){top:33%;height:67%}
+ .hero h1{font-size:clamp(46px,6.15vw,76px)}
+ .question-card{min-height:345px}
+ .options .option{min-height:112px}
+ .result-layout{grid-template-columns:minmax(248px,.9fr) minmax(0,1.25fr);grid-template-areas:"art title" "art feedback";column-gap:clamp(28px,5vw,60px);row-gap:16px}
+ .result-art{position:sticky;top:20px}
+ .result-art .pet-art{max-width:none}
+ .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+ .profile-row{grid-template-columns:110px 1fr 50px;gap:14px;font-size:15px}
+}
+@media(min-width:1024px){
+ .hero{gap:60px;min-height:520px}
+ .hero-art{aspect-ratio:1.08}
+ .gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .top{padding-top:20px;padding-bottom:20px}
+}
+@media(max-width:359px){
+ .brand{gap:7px;font-size:15px;letter-spacing:0}
+ .top{gap:6px}
+ .logo{width:28px;height:28px}
+ .nav .subtle{font-size:13px}
+ .hero h1{font-size:34px}
+ .result-name{font-size:32px}
+ .profile-row{grid-template-columns:76px 1fr 40px}
+ .gallery{gap:14px 10px}
+}
+@media(hover:hover) and (pointer:fine){
+ .btn:not(:disabled):hover{background:var(--green-dark);color:#fff;border-color:var(--green-dark)}
+ .btn.secondary:hover,.btn.outline:hover{background:#e6ebdf;color:var(--green);border-color:#91a697}
+ .option:hover{border-color:var(--green);background:#e8eee2}
+ .subtle:hover{text-decoration:underline;text-underline-offset:4px}
+}
+@media(prefers-reduced-motion:reduce){.progress i{transition:none}button:active:not(:disabled){transform:none}}
 </style>
 </head>
 <body>
-<header class="top"><div class="brand"><span class="logo" aria-hidden="true">✦</span>健促動物圖鑑</div><nav class="nav"><button class="subtle" id="navGallery">角色圖鑑</button></nav></header>
-<main>
-<section id="home" class="view active">
- <div class="hero"><div class="hero-copy">
- <div class="kicker">健康促進學校 · 角色探索</div>
- <h1>你是哪一種<br><em>健促推動者？</em></h1>
- <p class="lead">從20道是非題探索你的健促工作處境，找到屬於你的冒險夥伴。</p>
- <div class="actions"><button class="btn" id="startBtn">開始探索</button><button class="btn secondary" id="galleryHome">看看角色圖鑑</button></div>
- <p class="smallprint">不必登入、不會上傳或保存您的作答。請依實際經驗選擇；這是需求探索，並非能力或心理測驗。</p>
- </div><div class="hero-art" aria-hidden="true"><div class="hero-grid" id="heroAnimals"></div></div></div>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">✦</span>健促動物圖鑑</div>
+  <nav class="nav" aria-label="主要導覽"><button class="subtle" id="navGallery">角色圖鑑</button></nav>
+</header>
+<main id="main">
+<section id="home" class="view active" aria-labelledby="homeTitle">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">健康促進學校 · 健多多研習</p>
+      <h1 id="homeTitle" tabindex="-1">你是哪一種<br><em>健促推動者？</em></h1>
+      <p class="lead">每一位推動者都有自己的工作節奏。透過 20 道是非題，發現你的健促冒險夥伴，以及最適合你的工作支援。</p>
+      <div class="actions"><button class="btn" id="startBtn">開始探索 <span aria-hidden="true">→</span></button><button class="btn secondary" id="galleryHome">瀏覽角色圖鑑</button></div>
+      <p class="smallprint">無須登入，作答不會儲存或上傳。這是工作需求探索，並非人格或能力測驗。</p>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="hero-grid" id="heroAnimals"></div></div>
+  </div>
 </section>
-<section id="quiz" class="view"><div class="quiz">
- <div class="progress-row"><span id="progressLabel"></span><span id="completionLabel"></span></div><div class="progress"><i id="progressFill"></i></div>
- <div class="card question-card"><h2 id="questionText"></h2><div class="options" id="answerOptions">
- <button class="option yes" data-value="1">是<small>符合我的經驗</small></button>
- <button class="option no" data-value="0">否<small>不符合我的經驗</small></button></div>
- <div id="reviewActions" hidden><p class="muted">20題已作答完畢。確認後將揭曉你的角色。</p><button id="finishBtn" class="btn" style="width:100%">揭曉我的角色</button></div></div>
- <div class="quiz-bottom"><button class="btn secondary small" id="prevBtn">← 上一題</button><span id="quizHint">依實際經驗選擇</span><button class="btn outline small" id="exitQuiz">離開</button></div>
- </div></section>
-<section id="result" class="view"><div class="result"><div class="result-head"><div class="kicker">你的健促推動者角色</div><h1>冒險夥伴已找到！</h1></div>
- <div class="card role-card"><div id="resultArt"></div><div><span id="resultTag" class="tag"></span><h2 class="role-name" id="resultName"></h2><p class="role-desc" id="resultSummary"></p><div class="support"><strong>健多多可以成為你的支援夥伴</strong><div id="resultSupport"></div></div></div></div>
- <details class="card profile" id="profile"><summary>查看我的五大面向需求</summary><p>比例越高代表本次作答反映的支持需求越多，不代表能力較弱。</p><div id="profileScores"></div></details>
- <div class="actions result-actions"><button class="btn secondary" id="resultGallery">探索其他角色</button><button class="btn" id="retakeBtn">重新探索</button></div>
- <p class="smallprint" style="text-align:center">角色反映本次作答呈現的工作困擾與支持需求，不是人格診斷或能力評等。</p>
- </div></section>
-<section id="galleryView" class="view"><div class="section-head"><div><h1>健促動物圖鑑</h1><p class="muted">十三種角色，各有不同的工作處境。</p></div><button class="btn secondary small" id="galleryBack">返回</button></div><div class="gallery" id="galleryCards"></div></section>
+<section id="quiz" class="view" aria-labelledby="questionText">
+  <div class="quiz">
+    <div class="progress-row"><span id="progressLabel"></span><span id="completionLabel"></span></div>
+    <div class="progress" role="progressbar" aria-label="作答進度" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progressTrack"><i id="progressFill"></i></div>
+    <div class="question-card">
+      <h2 id="questionText" tabindex="-1"></h2>
+      <div class="options" id="answerOptions" role="group" aria-labelledby="questionText">
+        <button class="option yes" data-value="1" aria-pressed="false"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>是</strong><small>符合我的經驗</small></span></button>
+        <button class="option no" data-value="0" aria-pressed="false"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><strong>否</strong><small>不符合我的經驗</small></span></button>
+      </div>
+      <div id="reviewActions" class="review-actions" hidden><p>已完成 20 題。你可以直接揭曉角色，也可以回到前一題修改。</p><button id="finishBtn" class="btn">揭曉我的角色 <span aria-hidden="true">→</span></button></div>
+    </div>
+    <p class="quiz-hint" id="quizHint">選擇後自動前往下一題，可返回修改。</p>
+    <div class="quiz-bottom"><button class="btn secondary small" id="prevBtn">← 上一題</button><button class="btn outline small" id="exitQuiz">離開探索</button></div>
+  </div>
+</section>
+<section id="result" class="view" aria-labelledby="resultName">
+  <div class="result">
+    <div class="result-layout">
+      <div class="result-heading">
+        <p class="eyebrow">你的健促推動者角色</p>
+        <h1 class="result-name" id="resultName" tabindex="-1"></h1>
+        <p id="resultTag" class="role-tag"></p>
+      </div>
+      <div id="resultArt" class="result-art"></div>
+      <div class="result-content">
+        <p class="encouragement" id="resultSummary"></p>
+        <div class="feedback-block"><h2>你可能遇到的挑戰</h2><p id="resultChallenge"></p></div>
+        <div class="feedback-block support"><h2>健多多可以這樣幫你</h2><p id="resultSupport"></p></div>
+      </div>
+    </div>
+    <details class="profile" id="profile"><summary>查看我的五大面向支持需求</summary><div class="profile-inner"><p>比例越高，代表本次作答反映的支持需求越多，並非能力評等。</p><div id="profileScores"></div></div></details>
+    <div class="actions result-actions"><button class="btn" id="resultGallery">探索其他角色</button><button class="btn secondary" id="retakeBtn">重新探索</button></div>
+    <p class="smallprint">角色反映這次作答中的工作處境與支持需求，不是對你人格或專業能力的判定。</p>
+  </div>
+</section>
+<section id="galleryView" class="view" aria-labelledby="galleryTitle">
+  <div class="section-head"><div><h1 id="galleryTitle" tabindex="-1">健促動物圖鑑</h1><p>十三種角色，各有不同的推動方式與支持需求。</p></div><button class="btn secondary small" id="galleryBack">返回</button></div>
+  <div class="gallery" id="galleryCards"></div>
+</section>
 </main>
 <footer class="foot">健促動物圖鑑 · 健多多研習活動｜答案僅在目前頁面中處理</footer>
 <script>
@@ -71,19 +263,19 @@ const QUESTIONS = [
  ["E","健促工作的推動品質容易受到承辦人員更替的影響。"]
 ];
 const ROLES = {
- AB:{file:"owl",emoji:"🦉",name:"博學貓頭鷹",tag:"知識探索",color:"#dce8f4",summary:"你正在尋找足夠的專業知識與校情線索，讓推動方向更有依據。",support:"從議題知識庫與五群體 SWOT 開始，逐步釐清問題與需求。"},
- AC:{file:"fox",emoji:"🦊",name:"百變狐狸",tag:"創意轉化",color:"#ffe5d7",summary:"你希望將專業知識變成新鮮且適合學校的推動點子。",support:"以議題知識、績優案例與校本條件重新組合策略。"},
- AD:{file:"beaver",emoji:"🦫",name:"築壩海狸",tag:"務實建設",color:"#e8ead6",summary:"你一邊補充專業知識，一邊處理密集的行政工作。",support:"運用結構化流程、知識庫與提問鷹架減少重複查找。"},
- AE:{file:"penguin",emoji:"🐧",name:"獨行企鵝",tag:"尋求支持",color:"#e0eef3",summary:"面對不熟悉的任務，你期待專業諮詢與更多可以同行的夥伴。",support:"先釐清議題與需求，再盤點行政、教師、家庭及社區資源。"},
- BC:{file:"falcon",emoji:"🦅",name:"偵察獵鷹",tag:"洞察方向",color:"#e6ece3",summary:"你想更精準地掌握問題，並找到真正回應需求的行動方案。",support:"把校情分析、問題辨識與優勢契機轉化為有依據的策略。"},
- BD:{file:"squirrel",emoji:"🐿️",name:"囤寶松鼠",tag:"資訊整理",color:"#fff0d9",summary:"大量資料和行政任務同時出現，你需要更有效率地整理與運用資訊。",support:"透過逐步分析將數據、需求、指標和方案串成決策脈絡。"},
- BE:{file:"wolf",emoji:"🐺",name:"領航灰狼",tag:"團隊凝聚",color:"#e3e4ee",summary:"你需要掌握不同群體的需求，也希望凝聚團隊一起推進。",support:"透過五群體 SWOT 辨識學校的優勢、合作機會與資源。"},
- CD:{file:"bee",emoji:"🐝",name:"勤勞工蜂",tag:"高效產出",color:"#fff1cf",summary:"你希望活動更有創意與價值，卻經常被例行行政事務占據時間。",support:"運用績優案例素材、活動盤點與提案架構，保留時間給專業決策。"},
- CE:{file:"spider",emoji:"🕷️",name:"織夢蜘蛛",tag:"資源串聯",color:"#efe4f6",summary:"你希望發展更好的方案，並把分散的人力與資源連結起來。",support:"從優勢與契機出發，連結課程、家庭、社區與各處室形成行動。"},
- DE:{file:"camel",emoji:"🐪",name:"負重駱駝",tag:"責任承擔",color:"#f7e7d3",summary:"你承擔著多重行政責任，但健促工作並不應該只是少數人的任務。",support:"以結構化工作流程盤點分工，將決策脈絡保留給團隊及下一任承辦人。"},
- LOW:{file:"kingfisher",emoji:"🐦",name:"自在翠鳥",tag:"從容推進",color:"#dceee6",summary:"目前問卷反映的困擾相對較少，你可以從現有基礎持續精進。",support:"透過精進區評讀成果，保留有效策略並掌握下一步的改進機會。"},
- MIX:{file:"chameleon",emoji:"🦎",name:"光譜變色龍",tag:"多元適應",color:"#e8efd7",summary:"你的支持需求呈現多元或並列的輪廓，未必適合只用兩個面向描述。",support:"依眼前最重要的任務，選擇示範區、實作區或精進區。"},
- HIGH:{file:"elephant",emoji:"🐘",name:"堅毅大象",tag:"全面支持",color:"#e1ece4",summary:"你同時面對多種工作挑戰；這不是能力不足，而是需要更全面的支持。",support:"先選擇一項最迫切的任務開始，善用 AI 輔助並尋求組織協作。"}
+ AB:{file:"owl",emoji:"🦉",name:"博學貓頭鷹",tag:"知識探索",color:"#dce8f4",summary:"你重視專業依據，也希望真正理解學校的健康需求，這份求知精神是推動健促的重要起點。",challenge:"當專業術語、推動原則與校情資料同時湧入，要把資訊整理成清楚的推動方向並不容易。",support:"健多多能協助你釐清議題知識與八大原則，運用五群體 SWOT 梳理校情、辨識需求，建立有依據的推動方向。"},
+ AC:{file:"fox",emoji:"🦊",name:"百變狐狸",tag:"創意轉化",color:"#ffe5d7",summary:"你願意把專業知識轉化為有趣且有意義的行動，讓健促更貼近學生與學校。",challenge:"當專業資訊不易轉化為實際活動，或既有活動逐漸缺乏新意時，構思新策略需要不少心力。",support:"健多多能依議題知識、績優案例和校本條件提供活動構想，協助你把案例轉化為適合自己學校的方案。"},
+ AD:{file:"beaver",emoji:"🦫",name:"築壩海狸",tag:"務實建設",color:"#e8ead6",summary:"你願意在繁忙工作中持續累積專業，並把健促任務一步步落實，這份踏實很可貴。",challenge:"同時掌握專業知識、搜尋資料與完成行政文件，容易讓準備時間變得零碎。",support:"健多多能透過知識庫、結構化工作流程與逐步提問，協助你掌握重點、整理資料並形成計畫草案，減少重複查找。"},
+ AE:{file:"penguin",emoji:"🐧",name:"獨行企鵝",tag:"尋求支持",color:"#e0eef3",summary:"你願意主動尋求專業建議與同行夥伴，懂得借力本身就是推動全校健促的重要能力。",challenge:"如果接手的任務比較陌生，或校內缺乏可共同討論與分工的人力，工作方向有時不容易確立。",support:"健多多能陪你釐清議題與推動原則，盤點行政、教師、家庭和社區資源，整理成可供團隊討論的推動構想。"},
+ BC:{file:"falcon",emoji:"🦅",name:"偵察獵鷹",tag:"洞察方向",color:"#e6ece3",summary:"你重視觀察與判斷，希望每一項健促活動都有清楚的理由與目的。",challenge:"校情資料往往繁雜，要從多項健康問題辨識優先需求，再發展合適的行動方案，需要時間與思考。",support:"健多多能協助你從校情資料辨識問題、發掘優勢與契機，逐步對應成效指標及可行的活動策略。"},
+ BD:{file:"squirrel",emoji:"🐿️",name:"囤寶松鼠",tag:"資訊整理",color:"#fff0d9",summary:"你重視資訊的累積與運用，願意把零散的資料整理成有價值的推動線索。",challenge:"校情數據和行政任務同時增加時，跨文件查找、整理與撰寫報告容易占用分析時間。",support:"健多多能協助你按議題整理資料、辨識需求與指標，將分析脈絡轉化成計畫或成果報告的草案。"},
+ BE:{file:"wolf",emoji:"🐺",name:"領航灰狼",tag:"團隊凝聚",color:"#e3e4ee",summary:"你重視不同群體的聲音，也期待健促成為全校共同參與的行動，這是凝聚團隊的重要基礎。",challenge:"學生、教師、行政、家庭及社區的需求與資源不盡相同，如何串聯並形成共同方向需要協調。",support:"健多多能運用五群體 SWOT 協助你盤點各方需求、優勢及合作契機，整理出可供團隊討論的分工與行動建議。"},
+ CD:{file:"bee",emoji:"🐝",name:"勤勞工蜂",tag:"高效產出",color:"#fff1cf",summary:"即使工作繁忙，你仍希望健促活動不只是完成任務，而能真正帶給學生有價值的改變。",challenge:"例行行政工作和期限常占去規劃時間，使新的活動構想或深入的策略思考不容易展開。",support:"健多多能協助你參考績優案例、盤點可行活動並形成提案架構，減少從零開始的時間，把心力留給專業決策。"},
+ CE:{file:"spider",emoji:"🕷️",name:"織夢蜘蛛",tag:"資源串聯",color:"#efe4f6",summary:"你看見人、資源與活動之間能彼此連結的可能，也願意讓更多夥伴一起參與健促。",challenge:"好點子要落實，往往需要課程、處室、家庭及社區資源共同配合；串聯這些資源並不簡單。",support:"健多多能從學校的優勢與契機出發，協助你媒合活動與合作資源，整理出適合跨處室與社區共學的行動構想。"},
+ DE:{file:"camel",emoji:"🐪",name:"負重駱駝",tag:"責任承擔",color:"#f7e7d3",summary:"你願意承擔工作責任、維持健促工作的延續，這份可靠的投入值得肯定。",challenge:"同時面對密集行政任務、有限分工及人員交接時，維持推動品質可能需要更多組織支持。",support:"健多多能協助你依結構化流程整理任務、盤點分工與決策脈絡，將推動經驗整理成可傳承的計畫資料。"},
+ LOW:{file:"kingfisher",emoji:"🐦",name:"自在翠鳥",tag:"從容推進",color:"#dceee6",summary:"從這次作答看來，你已經有相對穩定的健促推動基礎，可以帶著現有經驗繼續向前。",challenge:"當工作逐漸步上軌道，下一步是辨識現行策略中值得保留的做法，以及還能發展的機會。",support:"健多多的精進區能協助你依八大原則評讀既有成果，梳理有效策略及可改進之處，規劃下一步行動。"},
+ MIX:{file:"chameleon",emoji:"🦎",name:"光譜變色龍",tag:"多元適應",color:"#e8efd7",summary:"你願意從不同角度看待健促工作，並依學校的實際狀況調整做法，這份彈性很有價值。",challenge:"你的支持需求可能分布在不同面向，或幾項需求同樣重要，因此不容易只用一種工作情境概括。",support:"健多多能依你眼前的任務，提供示範案例、引導實作或評讀既有計畫，陪你把多元需求整理成清楚的下一步。"},
+ HIGH:{file:"elephant",emoji:"🐘",name:"堅毅大象",tag:"全面支持",color:"#e1ece4",summary:"你願意在多重任務中持續投入健康促進工作，這份責任感與堅持值得肯定。",challenge:"從這次作答看來，多個工作環節可能同時需要支持；有限的時間與資源，讓梳理優先順序和推動策略更具挑戰。",support:"健多多能陪你先選定一項最迫切的任務，依八大原則逐步盤點校情、辨識需求、形成策略與分工建議，整理出可供校內討論的計畫草案。"}
 };
 function validateAnswers(a){return Array.isArray(a)&&a.length===20&&a.every(x=>x===0||x===1)}
 function classify(answers){
@@ -106,44 +298,142 @@ function classify(answers){
 <script>
 /* Personal-only quiz: answers and scores live only in memory for this page. */
 const $=id=>document.getElementById(id);
-const state={view:"home",galleryReturn:"home",answers:Array(20).fill(null),q:0,result:null};
+const state={view:"home",galleryReturn:"home",answers:Array(QUESTIONS.length).fill(null),q:0,result:null};
+const total=QUESTIONS.length;
 const assetBase="assets/characters/";
-function art(role,showText=true){
- const node=document.createElement("div");node.className="pet-art";node.style.setProperty("--pet-bg",role.color);
- const placeholder=document.createElement("div");placeholder.className="placeholder";placeholder.setAttribute("aria-hidden","true");placeholder.textContent=role.emoji;
- if(showText){const span=document.createElement("span");span.textContent="角色圖片預留";placeholder.append(span)}
- const img=document.createElement("img");img.alt=role.name;img.loading="lazy";img.onload=()=>img.classList.add("loaded");img.onerror=()=>img.remove();img.src=assetBase+role.file+".png";
- node.append(placeholder,img);return node;
+const viewTitles={home:"homeTitle",quiz:"questionText",result:"resultName",galleryView:"galleryTitle"};
+const focusHeading=id=>$(id)?.focus?.({preventScroll:true});
+
+function art(role,eager=false){
+  const node=document.createElement("div");
+  node.className="pet-art";
+  node.style.setProperty("--pet-bg",role.color);
+  const placeholder=document.createElement("div");
+  placeholder.className="placeholder";
+  placeholder.setAttribute("aria-hidden","true");
+  placeholder.textContent=role.emoji;
+  const img=document.createElement("img");
+  img.alt=""; // The adjacent role name identifies this decorative illustration.
+  img.width=640;img.height=640;
+  img.loading=eager?"eager":"lazy";
+  img.decoding="async";
+  img.onload=()=>img.classList.add("loaded");
+  img.onerror=()=>img.remove();
+  img.src=assetBase+role.file+".png";
+  node.append(placeholder,img);
+  return node;
 }
-function displayView(id){document.querySelectorAll(".view").forEach(e=>e.classList.toggle("active",e.id===id));state.view=id;window.scrollTo(0,0)}
-function openGallery(){state.galleryReturn=state.view;displayView("galleryView")}
-function loadGallery(){for(const role of Object.values(ROLES)){const c=document.createElement("article");c.className="card mini-card";const h=document.createElement("h3");h.textContent=role.name;const p=document.createElement("p");p.textContent=role.tag;const desc=document.createElement("p");desc.textContent=role.summary;c.append(art(role),h,p,desc);$("galleryCards").append(c)}}
-function start(){state.answers=Array(20).fill(null);state.q=0;state.result=null;renderQuestion();displayView("quiz")}
-function renderQuestion(){
- const done=state.answers.filter(v=>v!==null).length;
- $("progressLabel").textContent=state.q===20?"確認完成":`第 ${state.q+1} / 20 題`;
- $("completionLabel").textContent=`已作答 ${done} 題`;$("progressFill").style.width=(done/20*100)+"%";
- $("answerOptions").hidden=state.q===20;$("answerOptions").style.display=state.q===20?"none":"grid";$("reviewActions").hidden=state.q!==20;
- $("prevBtn").disabled=state.q===0;$("quizHint").textContent=state.q===20?"可返回修改":"依實際經驗選擇";
- $("questionText").textContent=state.q===20?"準備好揭曉你的角色了嗎？":QUESTIONS[state.q][1];
- document.querySelectorAll(".option").forEach(b=>{const selected=state.answers[state.q]===Number(b.dataset.value);b.classList.toggle("chosen",selected);b.setAttribute("aria-pressed",String(selected))});
+
+function displayView(id){
+  document.querySelectorAll(".view").forEach(e=>e.classList.toggle("active",e.id===id));
+  state.view=id;
+  window.scrollTo(0,0);
+  focusHeading(viewTitles[id]);
 }
-function answer(v){if(state.q>=20||(v!==0&&v!==1))return;state.answers[state.q]=v;state.q++;renderQuestion()}
-function finish(){if(!validateAnswers(state.answers))return;state.result=classify(state.answers);showResult(state.result)}
+
+function openGallery(){
+  if(state.view==="galleryView")return;
+  state.galleryReturn=state.view;
+  displayView("galleryView");
+}
+
+function loadGallery(){
+  for(const role of Object.values(ROLES)){
+    const card=document.createElement("article");
+    card.className="mini-card";
+    const title=document.createElement("h2");title.textContent=role.name;
+    const tag=document.createElement("p");tag.className="mini-tag";tag.textContent=role.tag;
+    const summary=document.createElement("p");summary.className="mini-summary";summary.textContent=role.summary;
+    card.append(art(role),title,tag,summary);
+    $("galleryCards").append(card);
+  }
+}
+
+function start(){
+  state.answers=Array(total).fill(null);
+  state.q=0;state.result=null;
+  renderQuestion();
+  displayView("quiz");
+}
+
+function renderQuestion(moveFocus=false){
+  const done=state.answers.filter(v=>v!==null).length;
+  const review=state.q===total;
+  $("progressLabel").textContent=review?"確認完成":`第 ${state.q+1} / ${total} 題`;
+  $("completionLabel").textContent=`已作答 ${done} 題`;
+  $("progressFill").style.width=(done/total*100)+"%";
+  $("progressTrack").setAttribute("aria-valuenow",String(done));
+  $("progressTrack").setAttribute("aria-valuetext",`已作答 ${done} 題，共 ${total} 題`);
+  $("answerOptions").hidden=review;
+  $("reviewActions").hidden=!review;
+  $("prevBtn").disabled=state.q===0;
+  $("quizHint").hidden=review;
+  $("questionText").textContent=review?"準備好揭曉你的角色了嗎？":QUESTIONS[state.q][1];
+  document.querySelectorAll(".option").forEach(button=>{
+    const selected=state.answers[state.q]===Number(button.dataset.value);
+    button.classList.toggle("chosen",selected);
+    button.setAttribute("aria-pressed",String(selected));
+  });
+  if(moveFocus){window.scrollTo(0,0);focusHeading("questionText");}
+}
+
+function answer(v){
+  if(state.q>=total||(v!==0&&v!==1))return;
+  state.answers[state.q]=v;
+  state.q++;
+  renderQuestion(true);
+}
+
+function finish(){
+  if(!validateAnswers(state.answers))return;
+  state.result=classify(state.answers);
+  showResult(state.result);
+}
+
 function showResult(result){
- const r=ROLES[result.key];$("resultArt").replaceChildren(art(r));$("resultName").textContent=r.name;$("resultTag").textContent=r.tag;$("resultSummary").textContent=r.summary;$("resultSupport").textContent=r.support;
- const root=$("profileScores");root.replaceChildren();
- for(const s of result.scores){
-  const row=document.createElement("div");row.className="profile-row";const label=document.createElement("span");label.className="profile-label";label.textContent=DIMENSIONS.find(d=>d.id===s.id).name;
-  const track=document.createElement("div");track.className="profile-track";const fill=document.createElement("div");fill.className="profile-fill"+(s.rate>=.6?" high":"");fill.style.width=(s.rate*100)+"%";track.append(fill);
-  const pct=document.createElement("span");pct.className="profile-pct";pct.textContent=Math.round(s.rate*100)+"%";row.append(label,track,pct);root.append(row);
- }
- $("profile").open=false;displayView("result");
+  const role=ROLES[result.key];
+  $("resultArt").style.setProperty("--pet-bg",role.color);
+  $("resultArt").replaceChildren(art(role,true));
+  $("resultName").textContent=role.name;
+  $("resultTag").textContent=role.tag;
+  $("resultSummary").textContent=role.summary;
+  $("resultChallenge").textContent=role.challenge;
+  $("resultSupport").textContent=role.support;
+  const root=$("profileScores");root.replaceChildren();
+  for(const score of result.scores){
+    const row=document.createElement("div");row.className="profile-row";
+    const label=document.createElement("span");label.className="profile-label";label.textContent=DIMENSIONS.find(d=>d.id===score.id).name;
+    const track=document.createElement("div");track.className="profile-track";track.setAttribute("aria-hidden","true");
+    const fill=document.createElement("div");fill.className="profile-fill";fill.style.width=(score.rate*100)+"%";track.append(fill);
+    const pct=document.createElement("span");pct.className="profile-pct";pct.textContent=Math.round(score.rate*100)+"%";
+    row.append(label,track,pct);root.append(row);
+  }
+  $("profile").open=false;
+  displayView("result");
 }
-function init(){for(const k of ["AB","AC","DE","HIGH"]){const c=document.createElement("div");c.className="hero-pet";c.append(art(ROLES[k],false));$("heroAnimals").append(c)}loadGallery()}
-$("navGallery").onclick=openGallery;$("galleryHome").onclick=openGallery;$("resultGallery").onclick=openGallery;$("galleryBack").onclick=()=>displayView(state.galleryReturn||"home");
-$("startBtn").onclick=start;document.querySelectorAll("[data-value]").forEach(b=>b.onclick=()=>answer(Number(b.dataset.value)));$("prevBtn").onclick=()=>{if(state.q>0){state.q--;renderQuestion()}};$("finishBtn").onclick=finish;
-$("exitQuiz").onclick=()=>{if(confirm("離開後，本次作答將不會保存。確定離開？")){state.answers=Array(20).fill(null);state.result=null;displayView("home")}};
+
+function init(){
+  for(const k of ["AB","AC","HIGH"]){
+    const container=document.createElement("div");
+    container.className="hero-pet";container.append(art(ROLES[k],true));
+    $("heroAnimals").append(container);
+  }
+  loadGallery();
+}
+
+$("navGallery").onclick=openGallery;
+$("galleryHome").onclick=openGallery;
+$("resultGallery").onclick=openGallery;
+$("galleryBack").onclick=()=>displayView(state.galleryReturn||"home");
+$("startBtn").onclick=start;
+document.querySelectorAll("[data-value]").forEach(button=>button.onclick=()=>answer(Number(button.dataset.value)));
+$("prevBtn").onclick=()=>{if(state.q>0){state.q--;renderQuestion(true)}};
+$("finishBtn").onclick=finish;
+$("exitQuiz").onclick=()=>{
+  if(confirm("離開探索後，本次作答會清除。確定離開？")){
+    state.answers=Array(total).fill(null);state.q=0;state.result=null;displayView("home");
+  }
+};
 $("retakeBtn").onclick=start;
 init();
 
